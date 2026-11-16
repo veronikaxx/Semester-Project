@@ -16,14 +16,24 @@
 @import url('https://fonts.googleapis.com/css2?family=Ole&family=Spicy+Rice&display=swap');
 
 
-body{
+body {
     font-family: Veronika;
-    margin: 0%;
+    margin: 0;
     padding: 0;
-    background-attachment: fixed;
     background-color: #f8eed5;
-; 
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    cursor: url("sym596.cur"), default;
+
 }
+a:active {
+    color: #fdeec7;
+    
+
+}
+
+
 header{
     background-color: #ad749d;
     color: #f8eed5;
@@ -33,9 +43,10 @@ header{
     padding-left: 5%;
     display: flex;
     flex-direction: row;
-
+    max-height: 40px;
     
 }
+
 header ul{
     list-style: none;
     display: flex;
@@ -43,6 +54,9 @@ header ul{
     font-size: 150%;
     margin: 0%;
     
+}
+header li:hover{
+    text-decoration: underline;    
 }
 #leva{
     width: 80%;
@@ -58,7 +72,7 @@ header ul{
 
 }
 
-header button {
+button {
     font-family: Veronika;
     font-size: 140%;
     color: #ad749d;
@@ -76,7 +90,7 @@ header button {
 
 }
 
-header button:hover {
+button:hover {
     font-family: Veronika;
     font-size: 140%;
     color: #fdeec7;
@@ -92,6 +106,9 @@ header button:hover {
     border-radius: 0.4rem;
 }
 
+
+
+
 #nadpis {
     position: relative;
     width: fit-content;
@@ -101,7 +118,7 @@ header button:hover {
 
 h1 {
     font-family: ole;
-    font-size: 8rem;
+    font-size: 6.5rem;
     letter-spacing: 0.01em;
     color: #ad749d;
     margin: 0;
@@ -110,10 +127,94 @@ h1 {
 
 #smallTitle {
     position: absolute;
-    top: 3rem;
-    left: 6rem;
+    top: 2rem;
+    left: 5rem;
     width: max-content;
     margin: 0;
     padding: 0;
     color: #ad749d;
+}
+
+
+
+
+#akvarko{
+    max-width: 35rem;
+}
+#akvarium{
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0;
+    padding: 0;
+}
+
+
+.normalButton{
+    background-color: transparent;
+    color: #ad749d;
+    margin: 0;
+    padding: 0;
+    margin-top: 20px;
+
+}
+.normalButton:hover{
+    background-color: transparent;
+    text-decoration: underline;
+    color: #ad749d;
+    
+    margin: 0;
+    padding: 0;
+}
+
+
+footer{
+    bottom: 0;
+    background-color: #ad749d;
+    display: flex;
+    padding: 20px;
+    justify-content: space-around;
+    align-items: center;
+    max-height: 40px;
+    margin-top: auto;
+
+}
+footer button{
+    font-family: Veronika;
+    font-size: 140%;
+    color: #ad749d;
+
+    padding-bottom: 7px;
+    padding-top: 7px;
+    padding-left: 20px;
+    padding-right: 20px;
+
+    background-color: #fdeec7;
+
+    border: none;
+    border-radius: 0.4rem;
+    border: 3px solid transparent;
+
+}
+footer button:hover{
+    font-family: Veronika;
+    font-size: 140%;
+    color: #fdeec7;
+
+    padding-bottom: 7px;
+    padding-top: 7px;
+    padding-left: 20px;
+    padding-right: 20px;
+
+    background-color: #ad749d;
+
+    border: none;
+    border-radius: 0.4rem;
+    border: 3px solid #fdeec7;
+
+}
+#donate{
+    font-size: 150%;
+    color: #fdeec7;
 }
