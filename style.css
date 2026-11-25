@@ -7,7 +7,7 @@
 
 @import url('https://fonts.googleapis.com/css2?family=Ole&family=Spicy+Rice&display=swap');
 
-html{       overflow: hidden;}
+html.no-scroll{       overflow: hidden;}
 
 body {
     font-family: RoyzNetFont;
@@ -21,7 +21,7 @@ body {
 
 }
 
-p{    font-size: 150%;}
+p{    font-size: 150%; line-height: 1.1;}
 h2{   font-size: 250%; text-decoration:underline;}
 
 
@@ -67,9 +67,13 @@ header li:hover{
 }
 
 #prava{
-    width: fit-content;
     display: flex;
-    justify-content: end;
+    justify-self: end;
+    gap: 20px;
+}
+#signInButton{
+    font-size: 200%;
+    align-self: center;
 }
 
 button {
@@ -125,7 +129,7 @@ h1 {
 #smallTitle {
     position: absolute;
     font-size: 150%;
-    top: 2rem;
+    top: 1.7rem;
     left: 5rem;
     width: max-content;
     margin: 0;
@@ -241,4 +245,101 @@ footer button:hover{
 #donate{
     font-size: 200%;
     color: #fdeec7;
+}
+
+
+
+
+#aboutBody img{
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+article {
+    width: 90%;
+    max-width: 1100px;
+    margin: 40px auto 0 auto;
+    box-sizing: border-box;
+}
+
+article:last-of-type {
+    margin-bottom: 40px;
+}
+
+article:not(.uvitani) {
+    display: grid;
+    grid-template-columns: 1fr 400px;
+    gap: 40px;
+    align-items: center;
+}
+
+.uvitani {
+    text-align: center;
+}
+
+.uvitani p {
+    margin: 20px 0 0 0;
+}
+
+figure {
+    margin: 0;
+}
+
+figcaption {
+    margin-top: 10px;
+}
+
+
+
+#login{
+    font-size: 200%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+#loginBody .uvitani{
+    margin: 5% 15% 5%;
+}
+.row{
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 20px;
+}
+
+.row label{
+    width: 220px;
+    white-space: nowrap;
+}
+
+form{
+    display: flex;
+    flex-direction: column;
+    gap: 1vw;
+}
+#submit{
+    color: #f8eed5;
+    background-color: #ad749d;
+    border: 2px solid #ad749d;
+    font-family: RoyzNetFont;
+    font-size: 100%;
+    padding: 5px 20px;
+    margin-top: 10px;
+    border-radius: 0.4rem;
+    width: fit-content;
+    align-self: flex-start;
+    cursor: pointer;
+
+}
+input{
+    background-color: #f8eed5;
+    border: #ad749d solid 2px;
+    border-radius: 0.4rem;
+    width: 30vw;
+    cursor: pointer;
+}
+label{
+    cursor: url("sym596.cur"), default;
 }
