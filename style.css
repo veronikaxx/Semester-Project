@@ -2,7 +2,10 @@
     font-family: 'RoyzNetFont';
     src: URL('Fonts/RoyzNetFont.otf') format('truetype');
 }
-
+@font-face {
+    font-family: 'IggyJeNej';
+    src: URL('Fonts/IggyJeNej.otf') format('truetype');
+}
 
 
 @import url('https://fonts.googleapis.com/css2?family=Ole&family=Spicy+Rice&display=swap');
