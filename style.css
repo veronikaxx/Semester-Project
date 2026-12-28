@@ -1,0 +1,348 @@
+@font-face {
+    font-family: 'RoyzNetFont';
+    src: URL('Fonts/RoyzNetFont.otf') format('truetype');
+}
+@font-face {
+    font-family: 'IggyJeNej';
+    src: URL('Fonts/IggyJeNej.otf') format('truetype');
+}
+
+
+@import url('https://fonts.googleapis.com/css2?family=Ole&family=Spicy+Rice&display=swap');
+
+html.no-scroll{       overflow: hidden;}
+
+body {
+    font-family: RoyzNetFont;
+    margin: 0;
+    padding: 0;
+    background-color: #f8eed5;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    cursor: url("sym596.cur"), default;
+
+}
+
+p{    font-size: 150%; line-height: 1.1;}
+h2{   font-size: 250%; text-decoration:underline;}
+
+
+header a, header a:link, header a:visited, header a:active {
+    color: inherit;
+    text-decoration: none;
+}
+
+header a:hover {
+    text-decoration: underline;
+}
+
+
+header{
+    background-color: #ad749d;
+    color: #f8eed5;
+    display: flex;
+    flex-direction: row;
+    max-height: 40px;
+    justify-content:space-between;
+    padding: 15px;
+    padding-left: 50px;
+    padding-right: 50px;
+
+}
+
+header ul{
+    list-style: none;
+    display: flex;
+    gap: 8%;
+    font-size: 200%;
+    padding: 0;
+    
+}
+header li:hover{
+    text-decoration: underline;    
+}
+#leva{
+    width: fit-content;
+    display: flex;
+    justify-content: baseline;
+    align-items: center;
+}
+
+#prava{
+    display: flex;
+    justify-self: end;
+    gap: 20px;
+}
+#signInButton{
+    font-size: 200%;
+    align-self: center;
+}
+
+button {
+    font-family: RoyzNetFont;
+    font-size: 200%;
+    color: #ad749d;
+
+    padding: 5px;
+
+    background-color: #fdeec7;
+
+    border: none;
+    border-radius: 0.4rem;
+    border: 3px solid transparent;
+
+}
+
+button:hover {
+    font-family: RoyzNetFont;
+    font-size: 200%;
+    color: #fdeec7;
+
+    padding: 5px;
+
+    background-color: #ad749d;
+
+    border: solid 3px #fdeec7;
+    border-radius: 0.4rem;
+    cursor: pointer;
+}
+
+#prava button{
+    padding: 5px 20px;
+}
+
+
+#nadpis {
+    position: relative;
+    width: fit-content;
+    margin: 0 auto;
+    padding: 0;
+}
+
+h1 {
+    font-family: ole;
+    font-size: 6.5rem;
+    letter-spacing: 0.01em;
+    color: #ad749d;
+    margin: 0;
+    padding: 0;
+}
+
+#smallTitle {
+    position: absolute;
+    font-size: 150%;
+    top: 1.7rem;
+    left: 5rem;
+    width: max-content;
+    margin: 0;
+    padding: 0;
+    color: #ad749d;
+}
+
+
+
+
+#akvarko{
+    max-width: 35rem;
+    padding-left: 100px;
+}
+#akvarium{
+
+    display: flex;
+    align-items:baseline;
+    justify-content: center;
+    margin: 0;
+    padding: 0;
+    margin-bottom: 20px;
+
+    
+}
+
+.FishShopIcon{
+    max-width: 100px;
+    transform: rotate(-15deg);
+    padding-left: 10px;
+
+}
+
+.FishShopIcon:hover {
+    transform: rotate(15deg);
+}
+
+#tlacitko{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.normalButton{
+    background-color: transparent;
+    color: #ad749d;
+    margin: 0;
+    padding: 0;
+    width: fit-content;
+    display: flex;
+
+}
+
+.normalButton:hover{
+    background-color: transparent;
+    text-decoration: underline;
+    color: #ad749d;
+    width: fit-content;
+    
+    margin: 0;
+    padding: 0;
+
+}
+
+
+footer{
+    bottom: 0;
+    background-color: #ad749d;
+    display: flex;
+    padding: 15px;
+    padding-left: 50px;
+    padding-right: 50px;
+    justify-content:space-between;
+    align-items: center;
+    max-height: 40px;
+    margin-top: auto;
+
+}
+footer button{
+    font-family: RoyzNetFont;
+    font-size: 200%;
+    color: #ad749d;
+
+    padding-bottom: 7px;
+    padding-top: 7px;
+    padding-left: 20px;
+    padding-right: 20px;
+
+    background-color: #fdeec7;
+
+    border: none;
+    border-radius: 0.4rem;
+    border: 3px solid transparent;
+
+}
+footer button:hover{
+    font-family: RoyzNetFont;
+    font-size: 200%;
+    color: #fdeec7;
+
+    padding-bottom: 7px;
+    padding-top: 7px;
+    padding-left: 20px;
+    padding-right: 20px;
+
+    background-color: #ad749d;
+
+    border: none;
+    border-radius: 0.4rem;
+    border: 3px solid #fdeec7;
+
+}
+#donate{
+    font-size: 200%;
+    color: #fdeec7;
+}
+
+
+
+
+#aboutBody img{
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+article {
+    width: 90%;
+    max-width: 1100px;
+    margin: 40px auto 0 auto;
+    box-sizing: border-box;
+}
+
+article:last-of-type {
+    margin-bottom: 40px;
+}
+
+article:not(.uvitani) {
+    display: grid;
+    grid-template-columns: 1fr 400px;
+    gap: 40px;
+    align-items: center;
+}
+
+.uvitani {
+    text-align: center;
+}
+
+.uvitani p {
+    margin: 20px 0 0 0;
+}
+
+figure {
+    margin: 0;
+}
+
+figcaption {
+    margin-top: 10px;
+}
+
+
+
+#login{
+    font-size: 200%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+#loginBody .uvitani{
+    margin: 5% 15% 5%;
+}
+.row{
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 20px;
+}
+
+.row label{
+    width: 220px;
+    white-space: nowrap;
+}
+
+form{
+    display: flex;
+    flex-direction: column;
+    gap: 1vw;
+}
+#submit{
+    color: #f8eed5;
+    background-color: #ad749d;
+    border: 2px solid #ad749d;
+    font-family: RoyzNetFont;
+    font-size: 100%;
+    padding: 5px 20px;
+    margin-top: 10px;
+    border-radius: 0.4rem;
+    width: fit-content;
+    align-self: flex-start;
+    cursor: pointer;
+
+}
+input{
+    background-color: #f8eed5;
+    border: #ad749d solid 2px;
+    border-radius: 0.4rem;
+    width: 30vw;
+    cursor: pointer;
+}
+label{
+    cursor: url("sym596.cur"), default;
+}

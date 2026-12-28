@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+    <?php include "_header.php";?>  
+    
+    <div id="nadpis">
+        <p id="smallTitle">Wellcome to the..</p>
+        <h1>Aquarium</h1>
+    </div>
+
+
+    <div id="akvarium">
+
+        <img src="pictures/akv3.png" alt="Obrázek akvária" id="akvarko">
+        <a href="fishstore.html"><img class="FishShopIcon" src="pictures/fishshop.PNG" alt="Ikonka rybičky"></a>
+
+    </div>
+
+    <div id="tlacitko"><button class="normalButton">Go to archive..</button></div>
+
+
+    <?php include "_footer.php";?>    
+</body>
+</html>

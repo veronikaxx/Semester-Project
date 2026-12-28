@@ -1,0 +1,57 @@
+<?php
+    require "validations.php";
+
+    $errors = [];
+    $name = '';
+    $email = '';
+
+    if ($_SERVER['REQUEST_METHOD'] === 'POST') {
+        $name  = trim($_POST['jmeno'] ?? '');
+        $email = trim($_POST['email'] ?? '');
+
+        $errors = validateForm($name, $email);
+
+        if (empty($errors)) {
+            // tady je vše v pořádku, můžeš data uložit apod.
+        }
+    }
+?>
+
+
+<!DOCTYPE html>
+<html lang="en" class="no-scroll">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>★ Aquarium ★</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <?php include "_header.php";?>    
+
+    <main>
+        <form action="" method="get">
+
+                <div class="row">
+
+                    <label for="jmeno">Jméno: </label>
+                    <input type="text" id="jmeno" name="jmeno">
+                </div>
+                
+                <div class="row">
+
+                    <label for="email">Email: </label>
+                    <input type="email" id="email" name="email">
+                </div>
+            <input type="submit" id="submit" name="submit">
+        </form>
+
+    </main>
+
+    
+    <?php include "_footer.php";?>    
+
+
+</body>
+</html>
