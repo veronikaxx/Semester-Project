@@ -17,6 +17,12 @@ form1.addEventListener('submit', (e) => {
 
     }
 
+    if (name.value.length > 20){
+        messages.push('Jméno nesmí být delší než 20 symbolů')
+
+    }
+
+
     if (password.value != password2.value){
         messages.push('Hesla se musí shodovat')
 
