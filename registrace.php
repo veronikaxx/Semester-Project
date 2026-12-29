@@ -35,7 +35,7 @@
     <?php include "_header.php";?>    
 
     <main>
-        <form action="test.php" method="get">
+        <form action="test.php" method="POST">
 
                 <div class="row">
 
