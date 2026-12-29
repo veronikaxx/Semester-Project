@@ -35,7 +35,7 @@
     <?php include "_header.php";?>    
 
     <main>
-        <form action="https://zwa.toad.cz/~dusekj15/vypisform.php" method="get">
+        <form action="test.php" method="get">
 
                 <div class="row">
 
