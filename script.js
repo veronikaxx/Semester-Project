@@ -12,8 +12,8 @@ form1.addEventListener('submit', (e) => {
         messages.push('Zadejte jméno prosím')
     }
     
-    if (password.length < 6){
-        messages.push('Heslo musí být alespoň 6 symbolů')
+    if (password.value.length < 8){
+        messages.push('Heslo musí být alespoň 8 symbolů')
 
     }
 
