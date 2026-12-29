@@ -2,7 +2,7 @@ const name = document.getElementById('name')
 const email = document.getElementById('email')
 const password = document.getElementById('password')
 const password2 = document.getElementById('password2')
-const form = document.getElementById('form')
+const form = document.getElementById('form1')
 
 const errorElement = document.getElementById('error')
 
@@ -39,9 +39,12 @@ form1.addEventListener('submit', (e) => {
     
     if (name.value.includes(' ') ){
         messages.push('Jméno nesmí obsahovat mezery')
-
     }
 
+    if (!email.value.includes('@')  ){
+        messages.push('toto není email')
+
+    }
 
     if (messages.length > 0){
         e.preventDefault()
