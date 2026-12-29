@@ -44,25 +44,25 @@
                 <div class="row">
 
                     <label for="name">Jméno: </label>
-                    <input type="text" id="name" name="name">
+                    <input type="text" id="name" name="name" required>
                 </div>
                 
                 <div class="row">
 
                     <label for="email">Email: </label>
-                    <input type="email" id="email" name="email">
+                    <input type="email" id="email" name="email" required>
                 </div>
                 
                 <div class="row">
 
                     <label for="password">Heslo: </label>
-                    <input type="password" id="password" name="password">
+                    <input type="password" id="password" name="password" required>
                 </div>
 
                 <div class="row">
 
                     <label for="password2">Heslo: </label>
-                    <input type="password2" id="password2" name="password2">
+                    <input type="password2" id="password2" name="password2" required>
                 </div>
 
             <input type="submit" id="submit" name="submit">
