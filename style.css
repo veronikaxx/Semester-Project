@@ -346,3 +346,8 @@ input{
 label{
     cursor: url("sym596.cur"), default;
 }
+
+#form1{
+    align-items: center;
+
+}
