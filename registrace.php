@@ -30,12 +30,16 @@
     <title>★ Aquarium ★</title>
 
     <link rel="stylesheet" href="style.css">
+    <script defer src="scirpt.js"></script>
 </head>
 <body>
-    <?php include "_header.php";?>    
+    <?php include "_header.php";?>
+    
+    <div id='error'></div>
 
     <main>
-        <form action="test.php" method="POST">
+
+        <form id="form1" action="test.php" method="POST" >
 
                 <div class="row">
 
@@ -48,6 +52,19 @@
                     <label for="email">Email: </label>
                     <input type="email" id="email" name="email">
                 </div>
+                
+                <div class="row">
+
+                    <label for="password">Heslo: </label>
+                    <input type="password" id="password" name="password">
+                </div>
+
+                <div class="row">
+
+                    <label for="password2">Heslo: </label>
+                    <input type="password2" id="password2" name="password2">
+                </div>
+
             <input type="submit" id="submit" name="submit">
         </form>
 
