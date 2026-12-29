@@ -2,7 +2,7 @@ const name = document.getElementById('name')
 const email = document.getElementById('email')
 const password = document.getElementById('password')
 const password2 = document.getElementById('password2')
-const form = document.getElementById('form1')
+const form1 = document.getElementById('form1')
 
 const errorElement = document.getElementById('error')
 
@@ -42,7 +42,7 @@ form1.addEventListener('submit', (e) => {
     }
 
     if (!email.value.includes('@')  ){
-        messages.push('toto není email')
+        messages.push('Zadejte platný email')
 
     }
 
