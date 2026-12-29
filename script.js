@@ -21,6 +21,21 @@ form1.addEventListener('submit', (e) => {
         messages.push('Hesla se musí shodovat')
 
     }
+    
+    if (name.value.startsWith('.') ){
+        messages.push('Jméno nesmí začínat tečkou')
+    }
+        
+    if (name.value.startsWith('_') ){
+        messages.push('Jméno nesmí začínat podtržítkem')
+    }
+
+    
+    if (name.value.includes(' ') ){
+        messages.push('Jméno nesmí obsahovat mezery')
+
+    }
+
 
     if (messages.length > 0){
         e.preventDefault()
@@ -30,3 +45,6 @@ form1.addEventListener('submit', (e) => {
     }
 
 })
+
+'ahoj svete'.includes(' ')   // true
+'ahojsvete'.includes(' ')    // false
