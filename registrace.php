@@ -62,7 +62,7 @@
                 <div class="row">
 
                     <label for="password2">Heslo: </label>
-                    <input type="password2" id="password2" name="password2" required>
+                    <input type="password" id="password2" name="password2" required>
                 </div>
 
             <input type="submit" id="submit" name="submit">
