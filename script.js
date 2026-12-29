@@ -54,6 +54,3 @@ form1.addEventListener('submit', (e) => {
     }
 
 })
-
-'ahoj svete'.includes(' ')   // true
-'ahojsvete'.includes(' ')    // false
