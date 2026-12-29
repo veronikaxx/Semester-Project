@@ -17,6 +17,11 @@ form1.addEventListener('submit', (e) => {
 
     }
 
+    if (password.value != password2.value){
+        messages.push('Hesla se musí shodovat')
+
+    }
+
     if (messages.length > 0){
         e.preventDefault()
         errorElement.innerText = messages.join(', ')
