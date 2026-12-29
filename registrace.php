@@ -43,8 +43,8 @@
 
                 <div class="row">
 
-                    <label for="jmeno">Jméno: </label>
-                    <input type="text" id="jmeno" name="jmeno">
+                    <label for="name">Jméno: </label>
+                    <input type="text" id="name" name="name">
                 </div>
                 
                 <div class="row">
