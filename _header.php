@@ -10,7 +10,7 @@
         </div>
 
         <div id="prava">
-            <a href="Registrace.php" id="signInButton">Sign in</a>
+            <a href="registrace.php" id="signInButton">Sign in</a>
             <a href="prihlaseni.php"><button>log in</button></a>
         </div>
 

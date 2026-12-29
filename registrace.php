@@ -1,4 +1,7 @@
 <?php
+
+    /*
+
     require "validations.php";
 
     $errors = [];
@@ -15,6 +18,7 @@
             // tady je vše v pořádku, můžeš data uložit apod.
         }
     }
+    */
 ?>
 
 
@@ -31,7 +35,7 @@
     <?php include "_header.php";?>    
 
     <main>
-        <form action="" method="get">
+        <form action="https://zwa.toad.cz/~dusekj15/vypisform.php" method="get">
 
                 <div class="row">
 
