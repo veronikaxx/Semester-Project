@@ -4,6 +4,19 @@ const password = document.getElementById('password')
 const password2 = document.getElementById('password2')
 const form = document.getElementById('form')
 
+const errorElement = document.getElementById('error')
+
 form1.addEventListener('submit', (e) => {
-    e.preventDefault()
+    let messages = []
+    if (name.value === '' || name.value == null) {
+        messages.push('Zadejte jméno prosím')
+    }
+    
+    if (messages.length > 0){
+        e.preventDefault()
+        errorElement.innerText = messages.join(', ')
+
+
+    }
+
 })
