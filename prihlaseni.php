@@ -18,18 +18,18 @@
     </div>
 
     <section id="login">
-        <form action="https://zwa.toad.cz/~dusekj15/vypisform.php" method="get">
+        <form id="form2" action="https://zwa.toad.cz/~dusekj15/vypisform.php" method="get">
 
                 <div class="row">
 
-                    <label for="jmeno">Jméno: </label>
-                    <input type="text" id="jmeno" name="jmeno">
+                    <label for="name">Jméno: </label>
+                    <input type="text" id="name" name="name">
                 </div>
 
                 <div class="row">
 
-                    <label for="heslo">Heslo: </label>
-                    <input type="password" id="heslo" name="heslo">
+                    <label for="password">Heslo: </label>
+                    <input type="password" id="password" name="password">
     
                 </div>
 
