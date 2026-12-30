@@ -369,3 +369,13 @@ label{
     width: 130px;
     flex-shrink: 0;
 }
+
+
+/* Error */
+
+#error1 {
+    background-color: rgba(180, 54, 54, 0.798);
+    border-radius: 8px;
+    color: #f8eed5;
+    max-width: 100%;
+}

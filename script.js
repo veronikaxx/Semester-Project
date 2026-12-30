@@ -6,7 +6,8 @@ const form1 = document.getElementById('form1')
 const form2 = document.getElementById('form2')
 
 
-const errorElement = document.getElementById('error')
+const error1Element = document.getElementById('error1')
+const error2Element = document.getElementById('error2')
 
 if (form1) {
 
@@ -52,7 +53,7 @@ form1.addEventListener('submit', (e) => {
 
     if (messages.length > 0){
         e.preventDefault()
-        errorElement.innerText = messages.join(', ')
+        error1Element.innerText = messages.join(', ')
 
 
     }
@@ -65,7 +66,7 @@ if (form2) {
     form2.addEventListener('submit', (e) => {
         if (password.value.length < 8) {
             e.preventDefault()
-            errorElement.innerText = 'Heslo musí být alespoň 8 symbolů'
+            error2Element.innerText = 'Heslo musí být alespoň 8 symbolů'
         }
     })
 }

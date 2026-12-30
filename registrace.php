@@ -35,7 +35,6 @@
 <body>
     <?php include "_header.php";?>
     
-    <div id='error'></div>
 
     <main id="regForm">
 
@@ -64,6 +63,9 @@
                     <label for="password2">Heslo znovu: </label>
                     <input type="password" id="password2" name="password2" >
                 </div>
+
+                <div id='error1'></div>
+
 
             <input type="submit" id="submit" name="submit">
         </form>

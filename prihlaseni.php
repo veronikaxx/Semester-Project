@@ -21,7 +21,6 @@
 
     <section id="login">
             
-        <div id="error"></div>
 
         <form id="form2" action="https://zwa.toad.cz/~dusekj15/vypisform.php" method="get">
 
@@ -37,6 +36,9 @@
                     <input type="password" id="password" name="password">
     
                 </div>
+
+                <div id="error2"></div>
+
 
                 <input type="submit" id="submit" name="submit">
 
