@@ -6,6 +6,8 @@
     <title>★ LogIn ★</title>
 
     <link rel="stylesheet" href="style.css">
+    <script defer src="script.js"></script>
+
 </head>
 <body id="loginBody">
     <?php include "_header.php";?>  
