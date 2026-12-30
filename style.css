@@ -298,6 +298,10 @@ figcaption {
     margin-top: 10px;
 }
 
+.foto {
+    width: 350px;
+}
+
 /* LogIn */
 
 
@@ -373,9 +377,18 @@ label{
 
 /* Error */
 
-#error1 {
+
+#error1, #error2 {
+    width: 0;
+    min-width: 100%;
+    box-sizing: border-box;
+    padding: 8px 12px;
     background-color: rgba(180, 54, 54, 0.798);
     border-radius: 8px;
     color: #f8eed5;
-    max-width: 100%;
+    font-size: 24px;
+}
+
+#error1:empty, #error2:empty {
+    display: none;
 }
