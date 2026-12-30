@@ -20,6 +20,9 @@
     </div>
 
     <section id="login">
+            
+        <div id="error"></div>
+
         <form id="form2" action="https://zwa.toad.cz/~dusekj15/vypisform.php" method="get">
 
                 <div class="row">

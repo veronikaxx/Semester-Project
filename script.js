@@ -8,6 +8,8 @@ const form2 = document.getElementById('form2')
 
 const errorElement = document.getElementById('error')
 
+if (form1) {
+
 form1.addEventListener('submit', (e) => {
     let messages = []
     if (name.value === '' || name.value == null) {
@@ -57,25 +59,13 @@ form1.addEventListener('submit', (e) => {
 
 })
 
-form2.addEventListener('submit', (e) => {
-    let messages = []
-    if (name.value === '' || name.value == null) {
-        messages.push('Zadejte jméno prosím')
-    }
-    
-    if (password.value.length < 8){
-        messages.push('Heslo musí být alespoň 8 symbolů')
+}
 
-    }
-
-
-    }
-
-    if (messages.length > 0){
-        e.preventDefault()
-        errorElement.innerText = messages.join(', ')
-
-
-    }
-
-})
+if (form2) {
+    form2.addEventListener('submit', (e) => {
+        if (password.value.length < 8) {
+            e.preventDefault()
+            errorElement.innerText = 'Heslo musí být alespoň 8 symbolů'
+        }
+    })
+}
