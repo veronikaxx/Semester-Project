@@ -392,3 +392,41 @@ label{
 #error1:empty, #error2:empty {
     display: none;
 }
+
+
+
+/* Tisk */
+
+@media print {
+    header, footer, form, #tlacitko {
+        display: none;
+    }
+
+
+    body {
+        display: block;
+        background-color: white;
+        color: black;
+    }
+
+    h1 {
+        color: black;
+        font-size: 3rem;
+    }
+
+    p {
+        font-size: 12pt;
+    }
+
+
+
+
+    .foto {
+        width: 200px;
+    }
+
+    figcaption a::after {
+        content: " (" attr(href) ")";
+        overflow-wrap: anywhere;
+    }
+}   

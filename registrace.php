@@ -30,7 +30,7 @@
     <title>★ Aquarium ★</title>
 
     <link rel="stylesheet" href="style.css">
-    <script defer src="script.js"></script>
+    <script defer src="forms.js"></script>
 </head>
 <body>
     <?php include "_header.php";?>
