@@ -37,7 +37,7 @@
     
     <div id='error'></div>
 
-    <main>
+    <main id="regForm">
 
         <form id="form1" action="test.php" method="POST" >
 
@@ -61,7 +61,7 @@
 
                 <div class="row">
 
-                    <label for="password2">Heslo: </label>
+                    <label for="password2">Heslo znovu: </label>
                     <input type="password" id="password2" name="password2" >
                 </div>
 

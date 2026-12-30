@@ -27,6 +27,7 @@ body {
 p{    font-size: 150%; line-height: 1.1;}
 h2{   font-size: 250%; text-decoration:underline;}
 
+/* Header */
 
 header a, header a:link, header a:visited, header a:active {
     color: inherit;
@@ -112,6 +113,8 @@ button:hover {
     padding: 5px 20px;
 }
 
+/* stránka */
+
 
 #nadpis {
     position: relative;
@@ -140,8 +143,7 @@ h1 {
     color: #ad749d;
 }
 
-
-
+/* main page */
 
 #akvarko{
     max-width: 35rem;
@@ -197,6 +199,8 @@ h1 {
 
 }
 
+/* footer */
+
 
 footer{
     bottom: 0;
@@ -251,6 +255,7 @@ footer button:hover{
 }
 
 
+/* about */
 
 
 #aboutBody img{
@@ -293,6 +298,7 @@ figcaption {
     margin-top: 10px;
 }
 
+/* LogIn */
 
 
 #login{
@@ -305,23 +311,8 @@ figcaption {
 #loginBody .uvitani{
     margin: 5% 15% 5%;
 }
-.row{
-    display: flex;
-    justify-content: flex-start;
-    align-items: center;
-    gap: 20px;
-}
 
-.row label{
-    width: 220px;
-    white-space: nowrap;
-}
 
-form{
-    display: flex;
-    flex-direction: column;
-    gap: 1vw;
-}
 #submit{
     color: #f8eed5;
     background-color: #ad749d;
@@ -348,9 +339,33 @@ label{
 }
 
 #form1{
+
+    font-size: 150%; 
+    line-height: 1.1;
+    
+}
+
+#regForm{
     display: flex;
     flex-direction: column;
     justify-content: center;
     align-items: center;
+    padding-top: 10%;
 
+}
+
+#regForm #row{
+
+    gap: 20px;
+}
+
+.row {
+    display: flex;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+.row label {
+    width: 130px;
+    flex-shrink: 0;
 }
