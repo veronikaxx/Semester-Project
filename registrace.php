@@ -1,4 +1,10 @@
+<?php  require("register.class.php");   ?>
 <?php
+
+    if(isset($_POST['submit'])) {
+        $user = new RegisterUser($_POST['name'], $_POST['password'])
+    }
+
 
     /*
 
@@ -17,6 +23,9 @@
         }
     }
     */
+
+    require "validations.php";
+
 ?>
 
 
@@ -36,7 +45,8 @@
 
     <main id="regForm">
 
-        <form id="form1" action="test.php" method="POST" >
+        <form id="form1" action="" method="POST" >
+
 
                 <div class="row">
 
@@ -52,16 +62,25 @@
                     <input type="password" id="password" name="password" >
                 </div>
 
+
                 <div class="row">
 
                     <label for="password2">Heslo znovu: </label>
                     <input type="password" id="password2" name="password2" >
                 </div>
 
-                <div id='error1'></div>
+                <div id='error1'>
+                    <p class="error"></p>
+                </div>
 
+                <p class="success"></p>
 
             <input type="submit" id="submit" name="submit">
+
+
+
+
+
         </form>
 
     </main>
