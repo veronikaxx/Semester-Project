@@ -1,6 +1,6 @@
 <?php
 
-function validateForm($name, $email) {
+function validateForm($name) {
     $errors = [];
 
     if ($name === '') {
@@ -10,10 +10,6 @@ function validateForm($name, $email) {
         $errors['name'] = 'Jméno musí mít 3 znaky mnimálně';
     }
 
-
-    elseif(mb_strlen($email) < 3 ){
-        $errors['name'] = 'Jméno musí mít 3 znaky mnimálně';
-    }
 
     return $errors;
 
