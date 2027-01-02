@@ -6,13 +6,11 @@
 
     $errors = [];
     $name = '';
-    $email = '';
 
     if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         $name  = trim($_POST['jmeno'] ?? '');
-        $email = trim($_POST['email'] ?? '');
 
-        $errors = validateForm($name, $email);
+        $errors = validateForm($name);
 
         if (empty($errors)) {
             // tady je vše v pořádku, můžeš data uložit apod.
