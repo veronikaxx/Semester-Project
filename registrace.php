@@ -23,11 +23,11 @@
 
 
 <!DOCTYPE html>
-<html lang="en" class="no-scroll">
+<html lang="cs" class="no-scroll">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>★ Aquarium ★</title>
+    <title>★ Registrace ★</title>
 
     <link rel="stylesheet" href="style.css">
     <script defer src="forms.js"></script>

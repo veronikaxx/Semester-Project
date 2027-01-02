@@ -1,9 +1,9 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="cs">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>★ Informace ★</title>
 
     <link rel="stylesheet" href="style.css">
 
@@ -12,7 +12,7 @@
     <?php include "_header.php";?>  
     
     <article class="uvitani">
-        <h1>About Us</h1>
+        <h1>O nás</h1>
         <p>Ahoj, jmenuji se Veronika, jsem z České republiky a tato webová stránka funguje jako zábavný způsob, jak podpořit naše místní charity. Níže každou charitu představím pomocí textu přímo z jejích webových stránek. Pod textem pak můžete využít přímý odkaz na vámi vybranou charitu a pomoci těm, kteří to potřebují.</p>
     </article>
 
@@ -25,7 +25,7 @@
         </div>
 
         <figure>
-            <img class="foto" src="pictures/foto1.jpg" alt="afgánistánská holčička čte">
+            <img class="foto" src="pictures/foto1.jpg" alt="Dívka v bílém šátku si ve třídě čte učebnici">
             <figcaption><a href="https://www.clovekvtisni.cz/nadeje-pro-afghanistan-sila-komunitniho-vzdelavani-13818gp">Zdroj - člověk v tísni</a></figcaption>
         </figure>
 
@@ -39,7 +39,7 @@
         </div>
 
         <figure>
-            <img class="foto" src="pictures/foto2.jpg" alt="afgánistánská holčička čte">
+            <img class="foto" src="pictures/foto2.jpg" alt="Usmívající se chlapec sedí na žlutém speciálním kole">
             <figcaption><a href="https://www.dobryandel.cz/o-nas/">Zdroj - Dobrý anděl</a></figcaption>
         </figure>
         
@@ -55,7 +55,7 @@
         </div>
 
         <figure>
-            <img class="foto" src="pictures/foto3.jpg" alt="afgánistánská holčička čte">
+            <img class="foto" src="pictures/foto3.jpg" alt="Kotce psího útulku poničené bouří, před nimi leží trosky střechy">
             <figcaption><a href="https://pesvnouzi.cz/">Zdroj - Pes v nouzi</a></figcaption>
         </figure>
 
