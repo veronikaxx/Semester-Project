@@ -19,8 +19,8 @@
 
     <div id="akvarium">
 
-        <img src="pictures/akv3.png" alt="Obrázek akvária" id="akvarko">
-        <a href="fishstore.html"><img class="FishShopIcon" src="pictures/fishshop.PNG" alt="Ikonka rybičky"></a>
+        <img src="pictures/akv3.png" alt="Akvárium s korály a rybkami ve zlatém zdobeném rámu" id="akvarko">
+        <a href="fishstore.php"><img class="FishShopIcon" src="pictures/fishshop.PNG" alt="Ikonka rybičky. Přejít do obchodu s rybičkami"></a>
 
     </div>
 
