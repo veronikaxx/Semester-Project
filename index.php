@@ -12,7 +12,7 @@
     <?php include "_header.php";?>  
     
     <div id="nadpis">
-        <p id="smallTitle">Wellcome to the..</p>
+        <p id="smallTitle">Vítejte v..</p>
         <h1>Aquarium</h1>
     </div>
 
@@ -24,7 +24,7 @@
 
     </div>
 
-    <div id="tlacitko"><button class="normalButton">Go to archive..</button></div>
+    <div id="tlacitko"><button class="normalButton">Podívat se do archivu..</button></div>
 
 
     <?php include "_footer.php";?>    

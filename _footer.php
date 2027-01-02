@@ -2,7 +2,7 @@
         <script defer src="donate.js"></script>
 
 
-        <p id="donate">Měň životy za cenu rybičky.</p>
+        <p id="donate">Změň život za cenu rybičky.</p>
         <button id="donateButton">Přispět</button>
 
     </footer>
